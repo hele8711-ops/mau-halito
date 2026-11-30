@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  background: #fdfdfd;
+  color: #222222;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.noticia {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 18px 16px 40px;
+}
+
+.alerta {
+  display: inline-block;
+  background: #c40000;
+  color: #ffffff;
+  font: bold 12px Arial, Helvetica, sans-serif;
+  letter-spacing: 1px;
+  padding: 4px 8px;
+}
+
+.titulo {
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 12px 0 10px;
+}
+
+.palavra-vermelha {
+  color: #e00000;
+  text-decoration: underline;
+}
+
+.palavra-sublinhada {
+  text-decoration: underline;
+}
+
+.subtitulo {
+  font-size: 19px;
+  line-height: 1.4;
+  font-weight: normal;
+  color: #555555;
+  margin: 0 0 14px;
+}
+
+.autor {
+  font: 13px Arial, Helvetica, sans-serif;
+  color: #777777;
+  margin-bottom: 14px;
+}
+
+.imagem {
+  margin: 0 0 18px;
+}
+
+.imagem img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.imagem figcaption {
+  font: italic 13px Arial, Helvetica, sans-serif;
+  color: #666666;
+  margin-top: 6px;
+}
+
+.noticia p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 0 16px;
+}
+
+.acao {
+  text-align: center;
+  margin: 28px 0 10px;
+}
+
+.botao-verdade {
+  display: inline-block;
+  background: #009ad1;
+  color: #ffffff;
+  text-decoration: none;
+  font: bold 19px Arial, Helvetica, sans-serif;
+  padding: 18px 26px;
+  border-radius: 6px;
+}
